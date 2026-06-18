@@ -1,0 +1,30 @@
+<%# Platzhalter-Startseite – Inhalte später ersetzen %>
+<section class="bg-brand-light">
+  <div class="max-w-6xl mx-auto px-6 py-24 md:py-32 text-center">
+    <p class="font-heading text-sm font-semibold uppercase tracking-wider text-brand mb-4">Zahnarztpraxis Kirchlindach</p>
+    <h1 class="font-heading text-4xl md:text-6xl font-bold text-ink-900 mb-6">
+      Ihr Lächeln in guten Händen
+    </h1>
+    <p class="text-lg text-mist-600 max-w-2xl mx-auto mb-10">
+      Platzhaltertext: Moderne Zahnmedizin in angenehmer Atmosphäre. Hier folgt
+      später die echte Einleitung der Praxis.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <%= link_to "Termin anfragen", kontakt_path,
+            class: "inline-block bg-brand text-white px-8 py-3 rounded-full font-medium hover:bg-brand-dark transition-colors" %>
+      <%= link_to "Unsere Leistungen", leistungen_path,
+            class: "inline-block border border-brand text-brand px-8 py-3 rounded-full font-medium hover:bg-white transition-colors" %>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 py-20">
+  <div class="grid md:grid-cols-3 gap-8">
+    <% ["Prophylaxe", "Behandlung", "Ästhetik"].each do |title| %>
+      <div class="bg-white rounded-2xl border border-mist-100 p-8">
+        <h2 class="font-heading text-xl font-semibold mb-3"><%= title %></h2>
+        <p class="text-mist-600 text-sm">Platzhalter: kurze Beschreibung dieser Leistung.</p>
+      </div>
+    <% end %>
+  </div>
+</section>
